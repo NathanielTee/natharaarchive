@@ -77,7 +77,7 @@
               code: "#01",
               title: "TERSKETSA AKU",
               body: "Aku menari dengan silpa, mengguratkan cahaya dan bayangan. Di antara garis itu, ada aku—bukan sekadar tangan yang berkarya, tapi hati yang ingin dicintai. Bukan karena tara atau warna, tapi karena aku adalah aku, dengan rahasya yang tak tersketsa.",
-              highlight: "Rahasia tak tersketsa",
+              highlight: "Rahasya tak tersketsa",
               meaning: {
                 ringkas: "Keinginan untuk dicintai karena keberadaan diri seutuhnya, bukan sekadar karya atau rupa.",
                 makna: "Karya seni sering kali menjadi cara seseorang menunjukkan dirinya kepada dunia. Namun, di balik setiap gambar dan goresan, ada sisi pribadi yang tidak selalu bisa terlihat oleh orang lain. Tulisan ini berbicara tentang keinginan untuk dicintai bukan hanya karena kemampuan, penampilan, atau sesuatu yang berhasil diciptakan, melainkan karena keberadaan diri itu sendiri. Ada bagian dari seseorang yang tidak bisa sepenuhnya digambarkan atau dijelaskan, tetapi tetap ingin dipahami dan diterima.",
@@ -632,7 +632,7 @@
               code: "#06",
               title: "BAYANGAN",
               body: "Bayangan selalu muncul ketika cahaya datang dari arah tertentu. Kadang ia memanjang di depanku, kadang berjalan diam-diam di belakangku, tetapi tidak pernah benar-benar meninggalkan langkah ini. Mungkin menerima diri sendiri bukan berarti menghilangkan bagian yang gelap, melainkan berhenti menganggapnya sebagai musuh.",
-              highlight: "Mengikuti jejak Cahaya",
+              highlight: "Mengikuti Jejak Cahaya",
               meaning: {
                 ringkas: "Berdamai dengan diri sendiri berarti berhenti memperlakukan sisi gelap dan masa lalu sebagai musuh.",
                 makna: "Setiap orang memiliki sisi yang terang maupun gelap, dan keduanya merupakan bagian dari diri yang sama. Bayangan tidak selalu menjadi sesuatu yang harus dihilangkan, sebab keberadaannya tidak dapat dipisahkan sepenuhnya dari cahaya. Tulisan ini menggambarkan penerimaan terhadap kekurangan, masa lalu, dan sisi diri yang selama ini dianggap tidak menyenangkan. Berdamai dengan diri sendiri berarti berhenti memperlakukan bagian tersebut sebagai musuh.",
@@ -739,7 +739,7 @@
               code: "#01",
               title: "BERJALAN",
               body: "Aku tak selalu tahu ke mana arah membawa. Sering kali, aku hanya mengikuti jalan di depan, merangkai hari tanpa menyoal ujungnya. Saat itu, aku sekadar berjalan—tanpa menyadari bahwa langkah paling sederhana pun mampu mempertemukan kita dengan sesuatu di luar rencana.",
-              highlight: "tanpa menyadari",
+              highlight: "Tanpa Menyadari",
               meaning: {
                 ringkas: "Langkah-langkah sederhana tanpa rencana besar sering kali justru mempertemukan kita dengan hal yang bermakna.",
                 makna: "Tidak semua perjalanan dimulai dengan tujuan yang jelas. Terkadang, seseorang hanya menjalani hari dan mengikuti arah yang tersedia tanpa mengetahui apa yang akan ditemukan. Namun, langkah-langkah sederhana tersebut dapat membawanya menuju pengalaman yang tidak pernah direncanakan sebelumnya. Tulisan ini menggambarkan bahwa sesuatu yang berarti terkadang ditemukan ketika seseorang sekadar bersedia untuk terus berjalan.",
@@ -752,7 +752,7 @@
               code: "#02",
               title: "SESUATU YANG BARU",
               body: "Aku sudah terlalu hafal susunan hariku; waktu yang berulang dan kejadian yang mudah ditebak. Lalu, sesuatu menyela di antara rutinitas itu. Tak banyak yang berubah di sekeliling, tetapi ada lipatan kecil dari hariku yang kini terasa berbeda. Hari yang sama, rupanya bisa menyimpan kejutan yang baru.",
-              highlight: "yang belum kukenal",
+              highlight: "Yang Belum Kukenal",
               meaning: {
                 ringkas: "Kehadiran satu hal kecil yang baru mampu memberi warna berbeda pada rutinitas yang tampak mudah ditebak.",
                 makna: "Rutinitas yang berlangsung berulang kali dapat membuat seseorang merasa telah mengenal seluruh pola kehidupannya. Namun, kehadiran satu hal baru mampu mengubah cara ia memandang hari-hari yang sebelumnya terasa sama. Perubahannya mungkin kecil dan tidak terlihat oleh orang lain, tetapi cukup untuk menghadirkan pengalaman yang berbeda. Tulisan ini menggambarkan bagaimana sesuatu yang baru dapat muncul di tengah kehidupan yang tampaknya sudah mudah ditebak.",
@@ -765,7 +765,7 @@
               code: "#03",
               title: "PENASARAN",
               body: "Awalnya, perhatianku sekadar singgah. Menoleh sebentar, lalu berlalu. Namun, tanpa sengaja aku mulai merekam detail yang biasa kulewatkan. Pikiranku diam-diam kembali ke sana. Rasa penasaran rupanya tak selalu berwujud pertanyaan; kadang ia sekadar perhatian yang enggan beranjak pergi.",
-              highlight: "enggan beranjak",
+              highlight: "Enggan Beranjak",
               meaning: {
                 ringkas: "Ketertarikan bermula dari perhatian sederhana yang diam-diam merekam detail dan enggan beranjak.",
                 makna: "Perhatian yang awalnya hanya singgah sebentar dapat perlahan berubah menjadi rasa penasaran. Seseorang mulai memperhatikan detail yang dahulu tidak dianggap penting dan tanpa sadar terus memikirkan hal yang sama. Tulisan ini menggambarkan awal mula ketertarikan, ketika sesuatu yang sederhana mulai memiliki tempat dalam pikiran dan tidak lagi mudah diabaikan.",
@@ -778,7 +778,7 @@
               code: "#04",
               title: "PERTANYAAN",
               body: "Setelah lekat memperhatikan, aku terdorong memahami lebih jauh—mencari makna di balik sikap dan hal-hal yang tak terucap. Semakin kuselami, makin kusadari bahwa mengenal bukan sekadar mengumpulkan jawaban. Untuk pertama kalinya, aku tak sekadar ingin tahu; aku ingin mengerti.",
-              highlight: "ingin mengerti",
+              highlight: "Ingin Mengerti",
               meaning: {
                 ringkas: "Peralihan dari sekadar rasa ingin tahu menuju kesungguhan untuk benar-benar mengerti.",
                 makna: "Rasa penasaran dapat berkembang menjadi keinginan untuk mengenal seseorang atau sesuatu dengan lebih mendalam. Perhatian tidak lagi berhenti pada apa yang terlihat, tetapi mulai mencari pemahaman terhadap sikap, kebiasaan, dan hal-hal yang tidak diucapkan. Tulisan ini menggambarkan perubahan dari sekadar ingin tahu menjadi keinginan untuk benar-benar mengerti.",
@@ -791,7 +791,7 @@
               code: "#05",
               title: "RUANG KECIL",
               body: "Aku mulai menyisakan ruang untuk hal yang sebelumnya tak pernah ada. Sedikit waktu, secuil perhatian, sebuah jeda di antara hariku yang penuh. Awalnya kulakukan dengan sadar, seperti membuka ruang di antara kebiasaan yang telah lama tersusun. Aku belum tahu seberapa besar ruang itu kelak tumbuh. Yang kutahu, aku tak lagi keberatan merombak kebiasaanku.",
-              highlight: "menyisakan ruang",
+              highlight: "Menyisakan Ruang",
               meaning: {
                 ringkas: "Kesediaan merombak kebiasaan lama demi menyisakan waktu dan jeda bagi kehadiran yang baru.",
                 makna: "Ketika sesuatu mulai dianggap penting, seseorang perlahan bersedia mengubah kebiasaannya untuk memberi tempat bagi hal tersebut. Ia mulai menyediakan waktu, perhatian, dan ruang dalam kehidupan yang sebelumnya telah tersusun. Tulisan ini menggambarkan tahap ketika kehadiran baru mulai diterima, meskipun seseorang belum mengetahui seberapa besar pengaruhnya kelak.",
@@ -804,7 +804,7 @@
               code: "#06",
               title: "MENJADI BAGIAN",
               body: "Tiba masanya aku tak perlu lagi sengaja menyisihkan waktu. Kehadirannya menyusup dalam hal biasa: cerita yang ingin kubagi, atau sekadar nama yang spontan kucari saat hari terasa terlampau panjang. Sesuatu yang dulu harus kuberi tempat, kini lebur berjalan bersama hari-hariku.",
-              highlight: "lebur berjalan",
+              highlight: "Lebur Berjalan",
               meaning: {
                 ringkas: "Kehadiran seseorang melebur secara alami ke dalam keseharian tanpa perlu lagi sengaja diusahakan.",
                 makna: "Sesuatu yang awalnya harus diberi ruang secara sengaja akhirnya mulai menjadi bagian alami dari kehidupan sehari-hari. Kehadiran seseorang tidak lagi terasa seperti tambahan dalam rutinitas, melainkan sesuatu yang secara spontan ikut hadir dalam berbagai aktivitas. Tulisan ini menggambarkan perkembangan kedekatan, ketika seseorang mulai menjadi bagian dari keseharian tanpa perlu terus-menerus diusahakan.",
@@ -817,7 +817,7 @@
               code: "#07",
               title: "DUGAAN",
               body: "Dalam ketidaktahuan, aku kerap terburu-buru menyusun makna. Satu ucapan kutafsirkan terlalu jauh; satu sikap kuberi arti yang belum tentu tepat. Kini aku belajar memberi batas antara apa yang benar terjadi dan apa yang riuh kubayangkan. Sebab tak semua yang terasa masuk akal benar-benar terjadi.",
-              highlight: "riuh kubayangkan",
+              highlight: "Riuh Kubayangkan",
               meaning: {
                 ringkas: "Belajar memisahkan kenyataan dari tafsir dan bayangan berlebihan yang disusun pikiran sendiri.",
                 makna: "Ketika mulai peduli terhadap seseorang, seseorang juga dapat menjadi lebih mudah menafsirkan setiap ucapan dan sikap secara berlebihan. Hal-hal sederhana terkadang diberi makna yang belum tentu sesuai dengan kenyataan. Tulisan ini menggambarkan pentingnya membedakan antara apa yang benar-benar terjadi dan apa yang hanya dibentuk oleh asumsi sendiri. Tidak semua hal yang terasa meyakinkan berarti benar.",
@@ -830,7 +830,7 @@
               code: "#08",
               title: "MENDAHULUI WAKTU",
               body: "Sesekali aku memaksa tahu ke mana arah ini bermuara. Mencari petunjuk dari sesuatu yang belum selesai, berharap hari ini memberi gambaran tentang esok. Saking sibuknya menghitung kemungkinan, aku lupa merengkuh apa yang sedang berlangsung. Masa depan belum tiba. Untuk sekarang, biarkan waktu mengiringi apa yang tengah berjalan.",
-              highlight: "merengkuh sekarang",
+              highlight: "Merengkuh Sekarang",
               meaning: {
                 ringkas: "Berhenti memaksa meramal akhir cerita agar tidak kehilangan makna dari apa yang sedang dijalani hari ini.",
                 makna: "Keinginan untuk mengetahui masa depan terkadang membuat seseorang terlalu sibuk memikirkan berbagai kemungkinan yang belum terjadi. Ia mencari kepastian dari hubungan atau keadaan yang masih berlangsung, hingga lupa menikmati apa yang sedang dimiliki saat ini. Tulisan ini mengingatkan bahwa masa depan tidak dapat dipastikan hanya dengan terus memikirkannya. Ada kalanya seseorang perlu membiarkan waktu berjalan dan memberi perhatian pada kehidupan yang sedang berlangsung.",
@@ -843,7 +843,7 @@
               code: "#09",
               title: "PERMULAAN",
               body: "Saat menoleh ke belakang, aku kesulitan menunjuk satu hari sebagai garis mula. Tak ada dentuman besar yang mengubah keadaan. Hanya percakapan dan pertemuan sederhana yang saat itu terasa biasa. Baru setelah semuanya terangkai, kusadari bahwa sesuatu telah dimulai jauh sebelumnya. Rupanya, permulaan tak selalu datang membawa tanda.",
-              highlight: "Jauh sebelumnya",
+              highlight: "Jauh Sebelumnya",
               meaning: {
                 ringkas: "Permulaan sering kali tidak hadir lewat peristiwa besar, melainkan baru disadari setelah terangkai utuh.",
                 makna: "Sebuah perjalanan atau hubungan tidak selalu memiliki satu titik awal yang dapat ditunjuk dengan jelas. Sesuatu mungkin telah dimulai melalui percakapan sederhana, pertemuan kecil, atau kejadian yang saat itu tampak biasa saja. Maknanya baru terlihat setelah berbagai pengalaman tersebut tersusun menjadi sebuah cerita. Tulisan ini menggambarkan bahwa permulaan terkadang baru disadari setelah seseorang melihat kembali perjalanan yang telah dilewati.",
@@ -856,7 +856,7 @@
               code: "#10",
               title: "YANG TAK KUKETAHUI",
               body: "Selama sibuk mengenal sosok lain, diam-diam kutemukan bagian diriku yang ikut terbuka. Terkadang, hal yang luput dari pandanganku justru tertangkap oleh matanya. Kukira proses mengenal hanya bergerak searah. Kini aku mengerti, terkadang seseorang dapat melihat bagian diriku yang selama ini tak pernah kusadari.",
-              highlight: "tatapan seseorang",
+              highlight: "Tatapan Seseorang",
               meaning: {
                 ringkas: "Proses mengenal orang lain juga membuka sisi diri sendiri yang selama ini luput dari pandangan pribadi.",
                 makna: "Dalam proses mengenal orang lain, seseorang terkadang justru menemukan sesuatu yang sebelumnya tidak ia ketahui tentang dirinya sendiri. Cara orang lain melihat dan memahami dirinya dapat memperlihatkan sisi yang selama ini luput dari perhatian pribadi. Tulisan ini menggambarkan hubungan sebagai proses yang tidak hanya membantu seseorang mengenal orang lain, tetapi juga membuka kesempatan untuk mengenali dirinya sendiri dengan cara yang berbeda.",
@@ -869,7 +869,7 @@
               code: "#11",
               title: "PERLAHAN",
               body: "Pada titik ini, semuanya tak lagi sekadar kebetulan yang numpang lewat. Ada perhatian yang tertinggal usai percakapan berakhir; ada cerita yang terbawa melintasi malam. Aku belum tahu nama dari rasa ini dan untuk pertama kalinya, aku tak tergesa melabelinya. Cukup bagiku mengakui, kehadirannya telah memiliki arti.",
-              highlight: "tidak sekadar lewat",
+              highlight: "Tidak Sekadar Lewat",
               meaning: {
                 ringkas: "Mengakui bahwa suatu kehadiran telah memiliki arti tanpa tergesa-gesa memberinya label.",
                 makna: "Ada titik ketika kehadiran seseorang mulai memiliki arti yang lebih besar daripada sekadar kebetulan. Perhatian tetap terasa setelah percakapan selesai, dan pengalaman bersama mulai terbawa dalam pikiran bahkan ketika keduanya sedang berjauhan. Namun, seseorang tidak harus terburu-buru menentukan nama atau bentuk dari perasaan tersebut. Tulisan ini menggambarkan kesediaan untuk mengakui bahwa sesuatu telah menjadi berarti, sambil membiarkannya berkembang secara alami.",
@@ -882,7 +882,7 @@
               code: "#12",
               title: "SEBELUM MENJADI",
               body: "Sebuah awal tak lantas menyuguhkan jawaban tentang kelanjutannya. Masih banyak yang harus dipelajari dari seni berjalan berdampingan. Keinginan semata tak cukup menjamin arah, namun ada kesediaan untuk memberi ruang pada apa yang tengah ditapaki. Untuk saat ini, kami belum harus tahu akan menjadi apa. Kami hanya perlu melangkah—satu per satu, dengan sungguh-sungguh.",
-              highlight: "satu per satu",
+              highlight: "Satu per Satu",
               meaning: {
                 ringkas: "Kesungguhan untuk melangkah berdampingan satu per satu tanpa menuntut kepastian masa depan di awal.",
                 makna: "Sebuah hubungan yang baru dimulai tidak harus langsung memiliki kepastian tentang masa depannya. Ada banyak hal yang masih perlu dipelajari ketika dua orang mulai mencoba berjalan berdampingan. Keinginan untuk bersama saja tidak cukup untuk menentukan arah, karena hubungan membutuhkan kesediaan, usaha, dan ruang bagi kedua pihak untuk berkembang. Tulisan ini menggambarkan tahap awal sebuah perjalanan bersama, ketika yang terpenting bukan mengetahui akan menjadi apa nantinya, melainkan kesungguhan dalam menjalani prosesnya.",
@@ -895,7 +895,7 @@
             id: "temu-penutup",
             title: "YANG KUTEMUKAN",
             body: "Aku tidak tahu apakah aku sudah menemukan apa yang kucari, sebab sejak awal pun aku tidak pernah benar-benar tahu apa yang sedang kucari. Ada banyak hal yang terjadi di sepanjang jalan, beberapa kulewati begitu saja, sementara yang lain membuatku berhenti dan melihat kembali. Mungkin tidak semuanya perlu kupahami sekarang.\n\nAku masih punya banyak hal untuk dipelajari, banyak jalan yang belum kulewati, dan banyak kemungkinan yang belum pernah terpikirkan sebelumnya. Aku tidak tahu ke mana semua ini akan membawaku, tetapi untuk saat ini, aku tidak keberatan jika perjalanan ini membawaku sedikit lebih jauh. Barangkali masih ada banyak hal yang belum kutemukan.",
-            highlight: "Masih ada di depan",
+            highlight: "Masih Ada di Depan",
             meaning: {
               ringkas: "Penemuan sejati bukanlah mencapai tujuan akhir, melainkan kesediaan terus berjalan terbuka.",
               makna: "Seseorang mungkin memulai perjalanan dengan harapan menemukan sesuatu, meskipun sejak awal tidak benar-benar tahu apa yang sedang dicari. Sepanjang perjalanan, berbagai pertemuan dan pengalaman memberinya pemahaman baru, tetapi tidak semuanya harus langsung menjadi jawaban. Penutup ini menggambarkan bahwa penemuan bukan selalu tentang mencapai tujuan akhir. Terkadang, hal yang paling berarti justru adalah kesediaan untuk terus berjalan dan terbuka terhadap kemungkinan yang belum diketahui.",
@@ -937,7 +937,7 @@
               code: "#01",
               title: "HARI-HARI BERIKUTNYA",
               body: "Hari-hari tetap bergerak dalam kebiasaan yang sama: ruang kelas, jalan pulang, dan hal-hal kecil yang kerap luput dari perhatian. Namun, di sela rutinitas itu, namamu mulai muncul lebih sering daripada yang kusadari. Belum banyak yang berubah, tetapi sejak kau hadir, hal-hal biasa seolah menyimpan arti yang sedikit berbeda.",
-              highlight: "Kehadiran yang baru",
+              highlight: "Kehadiran yang Baru",
               meaning: {
                 ringkas: "Kehadiran yang mengubah hal biasa.",
                 makna: "Karya ini menggambarkan awal dari sebuah ketertarikan yang belum sepenuhnya disadari. Seseorang mulai mengambil tempat dalam pikiran, bukan melalui peristiwa besar, melainkan lewat kehadiran sederhana di tengah rutinitas. Hal-hal yang sebelumnya terasa biasa perlahan memperoleh arti baru, seolah dunia tidak berubah, tetapi cara seseorang memandangnya telah berbeda.",
@@ -950,7 +950,7 @@
               code: "#02",
               title: "YANG KUTUNGGU",
               body: "Ada saat-saat ketika kubuka ponsel tanpa tujuan, sekadar berharap namamu muncul di antara notifikasi yang lain. Sering kali, satu pesan darimu cukup untuk menggeser suasana hari yang semula biasa saja. Mungkin bagimu itu hanya kabar singkat, tetapi entah sejak kapan, ada bagian dari diriku yang selalu menanti namamu di layar.",
-              highlight: "Menanti kabarmu",
+              highlight: "Menanti Kabarmu",
               meaning: {
                 ringkas: "Menemukan seseorang dalam hal-hal yang dinantikan.",
                 makna: "Karya ini berbicara tentang bagaimana perhatian kecil dapat menjadi bagian penting dari keseharian. Sebuah pesan sederhana mampu mengubah suasana hati, sementara kehadiran seseorang mulai dinantikan bahkan tanpa alasan yang jelas. Tanpa disadari, seseorang telah menjadi bagian dari hal-hal kecil yang membuat hari terasa lebih berarti.",
@@ -963,7 +963,7 @@
               code: "#03",
               title: "DI ANTARA CERITA",
               body: "Kita bercerita tentang banyak hal, dari perkara yang penting hingga hal remeh yang mungkin tak akan kita ingat esok hari. Perlahan, aku mengenali caramu menyusun cerita, tawamu di tengah kalimat, juga jeda ketika kau sedang mencari kata yang tepat. Barangkali bukan cerita-cerita itu yang membuatku betah, melainkan perasaan bahwa waktu selalu berjalan lebih ringan saat aku mendengarkanmu.",
-              highlight: "Nyaman dalam percakapan",
+              highlight: "Nyaman dalam Percakapan",
               meaning: {
                 ringkas: "Kedekatan yang tumbuh melalui percakapan.",
                 makna: "Karya ini menggambarkan bagaimana seseorang dapat merasa dekat melalui hal-hal yang dibagikan bersama. Percakapan sederhana perlahan membuka ruang untuk mengenali kebiasaan, pemikiran, dan sisi personal satu sama lain. Pada akhirnya, kenyamanan tidak selalu berasal dari apa yang dibicarakan, melainkan dari perasaan bahwa seseorang bersedia mendengarkan dan dipahami.",
@@ -976,7 +976,7 @@
               code: "#04",
               title: "KEBIASAAN BARU",
               body: "Kini, setiap kali menemukan sesuatu yang menarik, ada dorongan kecil untuk segera membaginya denganmu. Sebuah lagu yang ingin kukirim, pemandangan yang sempat kutemui, atau kejadian remeh yang tiba-tiba terasa lebih berarti jika kau tahu. Tanpa pernah kurencanakan, kau mulai menjadi bagian dari banyak hal yang kulakukan, bahkan ketika kita sedang berjauhan.",
-              highlight: "Menjadi bagian dari hari",
+              highlight: "Menjadi Bagian dari Hari",
               meaning: {
                 ringkas: "Seseorang yang mulai menjadi bagian dari keseharian.",
                 makna: "Karya ini menunjukkan perubahan kecil yang muncul ketika ketertarikan berkembang menjadi kedekatan. Keinginan untuk membagikan hal-hal sederhana menjadi bentuk perhatian yang tidak selalu membutuhkan ungkapan langsung. Seseorang perlahan hadir dalam banyak bagian kehidupan, bahkan ketika jarak memisahkan keduanya.",
@@ -989,7 +989,7 @@
               code: "#05",
               title: "SESUATU",
               body: "Semakin banyak waktu kita habiskan untuk bercerita, semakin banyak hal kecil tentangmu yang menetap dalam ingatanku. Caramu mengingat sesuatu yang pernah kusebut sepintas, perhatian yang datang tanpa diminta, juga waktu yang kau sisihkan di tengah kesibukan. Hal-hal sederhana itu perlahan mengubah cara pandangku terhadap kedekatan ini. Aku mulai bertanya-tanya, apakah rasa nyaman yang selama ini kukenal telah tumbuh menjadi sesuatu yang lain.",
-              highlight: "Sesuatu yang berbeda",
+              highlight: "Sesuatu yang Berbeda",
               meaning: {
                 ringkas: "Kesadaran bahwa kedekatan mulai memiliki arti berbeda.",
                 makna: "Karya ini membahas perubahan cara seseorang memandang sebuah hubungan. Perhatian yang konsisten dan hal-hal kecil yang sebelumnya dianggap biasa mulai meninggalkan kesan lebih dalam. Dari sana muncul pertanyaan tentang batas antara kenyamanan dan perasaan yang lebih besar, ketika sesuatu yang belum memiliki nama mulai terasa sulit untuk diabaikan.",
@@ -1002,7 +1002,7 @@
               code: "#06",
               title: "TANPA KUSADARI",
               body: "Aku tak tahu kapan perasaan ini mulai berubah. Tak ada satu kejadian yang bisa kutunjuk sebagai awalnya; semuanya berlangsung begitu pelan, nyaris tanpa suara. Kini, namamu tinggal lebih lama dalam pikiranku, dan kabarmu menjadi sesuatu yang ingin kutahu bahkan tanpa alasan untuk bertanya. Mungkin perasaan ini tumbuh di sela percakapan kita, di antara hari-hari yang berjalan seperti biasa. Saat akhirnya kusadari, aku sudah tak lagi memandang kehadiranmu dengan cara yang sama.",
-              highlight: "Perasaan yang tumbuh",
+              highlight: "Perasaan yang Tumbuh",
               meaning: {
                 ringkas: "Perasaan yang tumbuh sebelum sempat dikenali.",
                 makna: "Karya ini menggambarkan bahwa jatuh hati tidak selalu memiliki awal yang jelas. Perasaan dapat tumbuh melalui kebiasaan, percakapan, dan kehadiran yang berulang, hingga akhirnya disadari ketika seseorang telah menempati ruang yang berbeda dalam pikiran. Ada hal-hal yang baru dapat dikenali setelah diam-diam menjadi bagian dari diri.",
@@ -1015,7 +1015,7 @@
               code: "#07",
               title: "ANTARA INGIN DAN TAKUT",
               body: "Ada keinginan untuk melangkah lebih dekat, tetapi setiap kali hendak maju, keraguan seolah menarikku kembali. Aku takut satu pengakuan dapat mengubah sesuatu yang selama ini terasa begitu mudah dijalani, atau membuat kita asing di tempat yang semula terasa akrab. Bagaimana jika setelah semua keberanian itu terkumpul, yang tersisa justru jarak di antara kita? Ternyata, berharap pada seseorang juga berarti memberi ruang bagi kemungkinan kehilangan, bahkan sebelum apa pun benar-benar dimulai.",
-              highlight: "Takut kehilangan",
+              highlight: "Takut Kehilangan",
               meaning: {
                 ringkas: "Kerentanan di balik keinginan untuk mendekat.",
                 makna: "Karya ini mengeksplorasi pertentangan antara keberanian dan ketakutan dalam menghadapi perasaan sendiri. Keinginan untuk melangkah lebih jauh berhadapan dengan kemungkinan kehilangan kedekatan yang telah dibangun. Sebab, ketika seseorang mulai berarti, harapan tidak lagi datang sendirian. Ia juga membawa ketakutan akan sesuatu yang mungkin berubah.",
@@ -1028,7 +1028,7 @@
               code: "#08",
               title: "YANG BELUM TERUCAP",
               body: "Berkali-kali kususun kalimat itu dalam kepala, membayangkan bagaimana bunyinya jika suatu hari benar-benar sampai kepadamu. Namun, setiap kesempatan terbuka, aku justru memilih diam dan mengalihkan percakapan, seolah kata-kata yang tertahan masih dapat menjaga semuanya tetap seperti semula. Bukan perasaanku yang belum menemukan bentuk, melainkan keberanianku yang belum tahu apakah hatimu menyediakan ruang untuk mendengarnya.",
-              highlight: "Kata yang tertahan",
+              highlight: "Kata yang Tertahan",
               meaning: {
                 ringkas: "Kejujuran yang masih tertahan oleh ketidakpastian.",
                 makna: "Karya ini berbicara tentang perasaan yang sebenarnya telah dikenali, tetapi belum menemukan keberanian untuk disampaikan. Kata-kata terus disusun dalam pikiran, sementara kesempatan untuk mengungkapkannya justru dilewatkan. Bukan karena seseorang belum memahami hatinya, melainkan karena ia belum tahu bagaimana perasaannya akan diterima oleh orang yang dituju.",
@@ -1041,7 +1041,7 @@
               code: "#09",
               title: "KEMUNGKINAN",
               body: "Aku mulai membaca kembali hal-hal kecil yang mungkin tak pernah kau maksudkan sebagai tanda: sesuatu tentangku yang masih kauingat, waktu yang kau sisihkan, atau percakapan yang terasa enggan diakhiri. Namun, aku tahu kebaikan tidak selalu menyimpan arti yang sama bagi dua orang, dan harapan mudah tumbuh dari sesuatu yang belum tentu nyata. Maka kubiarkan pertanyaan itu tinggal di antara kita, sembari diam-diam berharap bahwa kita sedang menunggu jawaban yang serupa.",
-              highlight: "Membaca isyarat",
+              highlight: "Membaca Isyarat",
               meaning: {
                 ringkas: "Harapan yang tumbuh di antara isyarat dan prasangka.",
                 makna: "Karya ini menggambarkan kecenderungan seseorang untuk mencari makna dari perhatian kecil ketika mulai menyimpan harapan. Setiap tindakan dapat terasa seperti petunjuk, meskipun belum tentu memiliki maksud yang sama. Di sini, seseorang belajar menghadapi ketidakpastian antara apa yang benar-benar terjadi dan apa yang diam-diam ingin dipercayainya.",
@@ -1054,7 +1054,7 @@
               code: "#10",
               title: "MENGAKUI",
               body: "Pada akhirnya, aku tak bisa lagi menyebutnya kebetulan atau sekadar rasa nyaman. Ada sesuatu yang selalu menarik pikiranku kembali kepadamu, bahkan ketika hari sedang dipenuhi hal lain. Setelah sekian lama berusaha mengabaikannya, aku berhenti mencari alasan untuk menyangkal apa yang kurasakan. Aku jatuh hati kepadamu, dan untuk pertama kalinya, kubiarkan diriku menyebut perasaan itu tanpa ragu.",
-              highlight: "Tak lagi berpura-pura",
+              highlight: "Tak Lagi Berpura-pura",
               meaning: {
                 ringkas: "Keberanian menerima perasaan sendiri.",
                 makna: "Karya ini menjadi titik ketika segala keraguan mulai menemukan kejelasan. Setelah berusaha menyangkal dan mencari alasan untuk mengabaikan perasaannya, seseorang akhirnya memilih untuk jujur terhadap dirinya sendiri. Mengakui bahwa ia jatuh hati menjadi bentuk keberanian pertama sebelum perasaan tersebut benar-benar dibagikan kepada orang lain.",
@@ -1067,7 +1067,7 @@
               code: "#11",
               title: "MEMBERI RUANG",
               body: "Mendekat berarti membiarkanmu melihat sisi-sisi diriku yang selama ini jarang kubuka. Ada kebiasaan yang mungkin sulit kau pahami, kekurangan yang belum sepenuhnya bisa kuterima, dan hari-hari ketika aku sendiri masih berusaha memahami diriku. Aku mulai mengerti bahwa kedekatan tak hanya tumbuh dari percakapan yang menyenangkan. Ada keberanian lain yang dibutuhkan: hadir tanpa terus menyembunyikan diri, lalu memberi ruang bagi satu sama lain untuk dikenal, termasuk pada bagian yang tak selalu mudah diperlihatkan.",
-              highlight: "Berani dikenal",
+              highlight: "Berani Dikenal",
               meaning: {
                 ringkas: "Keberanian untuk hadir tanpa menyembunyikan diri.",
                 makna: "Karya ini memperluas pemahaman tentang kedekatan, bahwa mengenal seseorang tidak cukup hanya melalui sisi-sisi yang menyenangkan. Ada kerentanan, kekurangan, dan bagian diri yang belum sepenuhnya dipahami. Memberi ruang berarti bersedia memperlihatkan diri secara lebih utuh sekaligus menerima bahwa orang lain juga memiliki sisi yang tidak selalu mudah dimengerti.",
@@ -1080,7 +1080,7 @@
               code: "#12",
               title: "UNTUK TINGGAL",
               body: "Kini, aku tak lagi ingin sekadar menjadi persinggahan dalam ceritamu. Aku ingin mengenal bagian-bagian dirimu yang belum sempat kauceritakan, merayakan hal-hal kecil bersamamu, dan tetap ada ketika hari-hari tidak selalu ramah. Aku tak membawa janji bahwa semuanya akan mudah; hanya keinginan untuk berjalan berdampingan, selama kita sama-sama ingin mencoba.",
-              highlight: "Memilih untuk tinggal",
+              highlight: "Memilih untuk Tinggal",
               meaning: {
                 ringkas: "Memilih untuk membangun kedekatan, bukan sekadar singgah.",
                 makna: "Karya ini menggambarkan perubahan dari keinginan untuk sekadar dekat menjadi kesediaan untuk menjalani hubungan dengan lebih sungguh-sungguh. Tinggal bukan berarti menjanjikan bahwa segala sesuatu akan berjalan sempurna, melainkan kesediaan untuk saling mengenal, menghadapi perubahan, dan tetap mencoba. Cinta mulai dipahami sebagai pilihan untuk berjalan bersama, bukan hanya perasaan yang menyenangkan.",
@@ -1093,7 +1093,7 @@
             id: "jatuh-penutup",
             title: "BOLEHKAH AKU TINGGAL",
             body: "Dulu, kupikir menemukan seseorang berarti sampai pada tujuan yang selama ini kucari. Namun, hidup masih membentangkan banyak jalan, menyimpan pertanyaan yang belum terjawab, dan mempertemukanku dengan bagian-bagian diri yang belum sepenuhnya kukenal. Barangkali seseorang tidak datang untuk mengakhiri pencarian itu. Barangkali ia hanya membuat perjalanan panjang terasa lebih layak ditempuh.\n\nAku masih tak tahu ke mana perjalanan ini akan membawa kita. Kali ini, aku tak ingin tergesa meminta kepastian dari segala yang belum terjadi. Masih ada hari-hari yang belum kita kenal, juga kemungkinan yang belum sempat kita beri nama. Dan mungkin, untuk sekarang, itu sudah cukup: aku tak harus mengetahui akhir cerita untuk bersedia menjalaninya.",
-            highlight: "Berhenti berlari",
+            highlight: "Berhenti Berlari",
             meaning: {
               ringkas: "Menerima ketidakpastian dan memilih untuk tetap berjalan bersama.",
               makna: "Penutup ini merangkum perjalanan emosional dari seluruh SKETSA JATUH. Setelah melalui ketertarikan, harapan, ketakutan, pengakuan, hingga keberanian untuk membuka diri, seseorang akhirnya memahami bahwa mencintai tidak selalu berarti menemukan tujuan akhir. Kehadiran seseorang tidak harus menjawab seluruh pertanyaan hidup atau mengakhiri pencarian terhadap diri sendiri. Pertanyaan “Bolehkah aku tinggal?” menjadi ungkapan keinginan untuk membangun sesuatu tanpa menuntut kepastian tentang masa depan. Ada kesadaran bahwa hubungan akan selalu berhadapan dengan perubahan dan hal-hal yang belum diketahui. Namun, ketidakpastian itu tidak lagi menjadi alasan untuk menghindar. Untuk pertama kalinya, seseorang bersedia menjalani perjalanan tanpa harus mengetahui bagaimana akhirnya.",
