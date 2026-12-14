@@ -1136,6 +1136,12 @@
               title: "KEHADIRAN",
               body: "Awalnya hanya obrolan yang seharusnya selesai dalam sepuluh menit. Kami mulai dari hal sepele, soal tugas yang belum tersentuh, lalu entah bagaimana sampai ke lagu-lagu lama dan cerita yang jarang kubagi. Jam di layar sudah lewat tengah malam ketika aku sadar. Keesokan harinya, aku sudah membuka ruang obrolan itu lagi bahkan sebelum sempat memikirkan alasannya.",
               highlight: "Sebuah Permulaan",
+              meaning: {
+                ringkas: "Obrolan singkat yang menjadi permulaan.",
+                makna: "Sebuah hubungan terkadang dimulai melalui peristiwa yang tampaknya sederhana dan tidak direncanakan. Percakapan yang awalnya hanya berlangsung sebentar dapat berkembang menjadi bagian dari keseharian yang terus dinantikan. Tulisan ini menggambarkan bagaimana sebuah pertemuan dapat menjadi permulaan dari sesuatu yang lebih berarti, bahkan ketika seseorang belum menyadari ke mana kedekatan tersebut akan membawanya.",
+                simbol: "Obrolan tengah malam, layar yang masih menyala",
+                hubungan: "Membuka SKETSA PULANG sebagai penutup serial, dengan pertemuan sederhana yang perlahan menjadi bagian dari keseharian.",
+              },
             },
             {
               id: "pulang-02",
@@ -1143,6 +1149,12 @@
               title: "HAL-HAL SEDERHANA",
               body: "Hal-hal tentangnya yang mulai kuingat cukup kecil: matcha yang hampir selalu ia pesan, es cokelat yang sesekali menggantikannya, dan photobooth yang masih terselip di sudut mejaku. Semuanya tampak remeh. Namun, justru yang kecil-kecil itu yang pertama kembali, bahkan sebelum hal-hal yang kukira lebih penting.",
               highlight: "Yang Tertinggal",
+              meaning: {
+                ringkas: "Kenangan menetap pada detail kecil.",
+                makna: "Kenangan tentang seseorang tidak selalu menetap melalui peristiwa besar atau pengalaman yang luar biasa. Justru detail kecil seperti makanan kesukaan, kebiasaan, atau benda yang berkaitan dengan sebuah pertemuan dapat menjadi bagian yang paling mudah diingat. Tulisan ini menggambarkan bagaimana perhatian terhadap hal-hal sederhana menjadi salah satu cara seseorang menyimpan kehadiran orang lain dalam ingatannya.",
+                simbol: "Matcha, es cokelat, photobooth",
+                hubungan: "Melanjutkan PULANG #01: setelah percakapan menjadi kebiasaan, hal-hal kecil tentangnya mulai tersimpan dalam ingatan.",
+              },
             },
             {
               id: "pulang-03",
@@ -1150,6 +1162,12 @@
               title: "TEMPAT AMAN",
               body: "Malam itu kepalaku terlalu penuh oleh tugas yang belum selesai, dan aku tak punya tenaga merapikannya menjadi cerita. Kami tetap terhubung lewat telepon; sesekali terdengar suaranya menguap pelan, diselingi bunyi-bunyi kecil dari ruang masing-masing. Aku tidak banyak bicara. Namun kamarku yang sepi tak lagi terasa sekadar ruang, sampai panggilan berakhir larut dan aku tertidur dengan lampu masih menyala.",
               highlight: "Di Ujung Telepon",
+              meaning: {
+                ringkas: "Rasa aman dari kehadiran yang sederhana.",
+                makna: "Kehadiran seseorang dapat memberikan rasa nyaman bahkan ketika tidak banyak hal yang perlu dibicarakan. Dalam keadaan lelah dan pikiran yang penuh, mengetahui bahwa seseorang tetap berada di ujung percakapan dapat membuat kesunyian terasa berbeda. Tulisan ini berbicara tentang kedekatan emosional yang tumbuh melalui kehadiran sederhana, ketika seseorang mulai menemukan rasa aman tanpa harus selalu menjelaskan apa yang sedang dirasakannya.",
+                simbol: "Telepon yang tetap tersambung, lampu yang menyala",
+                hubungan: "Memperdalam PULANG #02: dari mengingat hal kecil menjadi menemukan rasa aman lewat kehadirannya.",
+              },
             },
             {
               id: "pulang-04",
@@ -1157,6 +1175,12 @@
               title: "MENGENALMU",
               body: "Sebelum bertemu, aku hanya mengenalnya lewat cerita dan sebuah voice note dengan tawa yang terdengar tak sempat ditahan. Saat akhirnya bertemu, aku datang dengan beberapa kalimat pembuka yang sudah kusiapkan. Rambut pendeknya, tingginya yang ternyata melampaui perkiraanku, dan caranya melambai dari seberang jalan membuat semuanya buyar. Sepanjang sore, aku lebih banyak diam dan memperhatikan.",
               highlight: "Pertemuan Pertama",
+              meaning: {
+                ringkas: "Bertemu sosok yang selama ini hanya dibayangkan.",
+                makna: "Mengenal seseorang melalui cerita dan percakapan tidak selalu sama dengan bertemu dan melihatnya secara langsung. Pertemuan pertama dapat menghadirkan pengalaman yang berbeda dari segala bayangan yang sebelumnya terbentuk dalam pikiran. Tulisan ini menggambarkan perubahan dari mengenal seseorang melalui gambaran yang dibangun sendiri menjadi berhadapan dengan kehadirannya secara nyata, termasuk kecanggungan dan hal-hal kecil yang membuat pertemuan tersebut membekas.",
+                simbol: "Voice note, lambaian dari seberang jalan",
+                hubungan: "Membawa kedekatan PULANG #03 dari suara menjadi pertemuan nyata, sebelum diuji jarak dan kesibukan pada PULANG #05.",
+              },
             },
             {
               id: "pulang-05",
@@ -1164,6 +1188,12 @@
               title: "BERTUMBUH",
               body: "Di tengah tugas, jadwal kuliah, dan hari yang berjalan cepat, kami sama-sama sibuk dengan urusan masing-masing. Minggu-minggu itu, pesan kami hanya berisi stiker yang sama atau kabar singkat sebelum kembali tenggelam. Aku ingin melihatnya sampai pada tujuan yang ia impikan, sambil tetap mengejar jalanku sendiri. Kadang kami hanya saling mendoakan dari jauh, dan ternyata itu cukup.",
               highlight: "Ruang untuk Tumbuh",
+              meaning: {
+                ringkas: "Saling mendukung tanpa harus selalu bersama.",
+                makna: "Kedekatan tidak selalu membutuhkan kebersamaan yang terus-menerus. Dua orang tetap dapat memiliki perjalanan dan tanggung jawab masing-masing tanpa harus kehilangan perhatian terhadap satu sama lain. Tulisan ini menggambarkan bentuk hubungan yang memberi ruang bagi pertumbuhan pribadi, ketika saling mendukung dan mendoakan menjadi cara untuk tetap hadir meskipun waktu dan kesibukan membatasi kebersamaan.",
+                simbol: "Stiker yang sama, doa dari jauh",
+                hubungan: "Menjadi jeda tenang setelah PULANG #04, ketika kedekatan belajar berjalan berdampingan dengan tujuan masing-masing.",
+              },
             },
             {
               id: "pulang-06",
@@ -1171,6 +1201,12 @@
               title: "KEMBALI BICARA",
               body: "Aku pernah menunggu terlalu lama karena gengsi, sampai permintaan maaf yang sederhana pun terasa sulit diucapkan. Ketika akhirnya kubalas, kalimatku sudah terlalu panjang dan penuh alasan, sementara ia hanya menjawab singkat bahwa semuanya baik-baik saja. Beberapa percakapan membuatku menimbang ulang kata-kata yang terlanjur keluar. Kadang aku masih terlambat menemukan cara memperbaiki keadaan, tetapi setidaknya aku mulai tahu kapan harus kembali bicara.",
               highlight: "Kata yang Tertahan",
+              meaning: {
+                ringkas: "Keberanian untuk kembali membuka percakapan.",
+                makna: "Dalam sebuah hubungan, kesalahpahaman dan keterlambatan dalam menyampaikan sesuatu dapat menciptakan jarak yang sebenarnya tidak diinginkan. Terkadang, seseorang baru memahami pentingnya komunikasi setelah menyadari bahwa diam terlalu lama justru membuat keadaan semakin sulit diperbaiki. Tulisan ini berbicara tentang keberanian untuk kembali membuka percakapan, mengakui kekurangan, dan memahami bahwa memperbaiki hubungan tidak selalu membutuhkan kata-kata yang sempurna, melainkan kesediaan untuk memulai kembali.",
+                simbol: "Permintaan maaf yang tertunda",
+                hubungan: "Menjawab jarak kecil pada PULANG #05 dengan belajar kapan harus kembali bicara, sebelum rasa takut pada PULANG #07.",
+              },
             },
             {
               id: "pulang-07",
@@ -1178,6 +1214,12 @@
               title: "TAKUT KEHILANGAN",
               body: "Malam itu pesanku belum juga dibalas, dan aku berkali-kali membuka layar ponsel. Kubaca ulang percakapan terakhir seperti memutar rekaman usang, mencari sesuatu yang mungkin terlewat, sementara di kepalaku bermunculan kemungkinan yang belum tentu terjadi. Ponsel sempat kuletakkan di bawah bantal, lalu kuambil lagi sebelum tidur. Di luar layar, hari tetap berjalan seperti biasa.",
               highlight: "Yang Belum Terjadi",
+              meaning: {
+                ringkas: "Takut kehilangan karena semakin berarti.",
+                makna: "Ketika seseorang telah menjadi bagian penting dalam kehidupan, ketidakpastian kecil dapat memunculkan berbagai kekhawatiran. Tidak adanya kabar atau perubahan dalam kebiasaan komunikasi terkadang membuat pikiran dipenuhi kemungkinan yang belum tentu terjadi. Tulisan ini menggambarkan ketakutan kehilangan yang muncul dari keterikatan emosional, ketika seseorang mulai menyadari bahwa semakin berarti sebuah hubungan, semakin besar pula rasa takut untuk kehilangannya.",
+                simbol: "Ponsel di bawah bantal, percakapan yang dibaca ulang",
+                hubungan: "Menyambung PULANG #06: ketika komunikasi mulai terjaga, kekhawatiran akan kehilangannya ikut tumbuh.",
+              },
             },
             {
               id: "pulang-08",
@@ -1185,6 +1227,12 @@
               title: "TIDAK SELALU MUDAH",
               body: "Perbedaan kami sering muncul dari perkara kecil: satu kalimat yang ditangkap dengan cara berbeda, atau diam yang dibiarkan terlalu lama. Pernah suatu sore ia merasa aku menjauh, padahal aku sendiri belum tahu bagaimana menjelaskan apa yang sedang kusimpan. Saat itu ia sudah terlanjur memesan dua gelas matcha dan menghabiskan keduanya sendirian sambil menunggu. Beberapa percakapan memang butuh lebih dari sekadar keberanian untuk dimulai.",
               highlight: "Jeda di Antara Kita",
+              meaning: {
+                ringkas: "Perbedaan yang butuh lebih dari rasa sayang.",
+                makna: "Kedekatan tidak membuat dua orang selalu memiliki cara berpikir dan memahami keadaan yang sama. Perbedaan dalam menyampaikan perasaan, menafsirkan tindakan, atau menghadapi masalah dapat menimbulkan kesalahpahaman yang tidak selalu mudah diselesaikan. Tulisan ini menggambarkan kenyataan bahwa hubungan membutuhkan lebih dari sekadar rasa sayang. Ada kesediaan untuk mendengarkan, memahami sudut pandang yang berbeda, dan belajar memperbaiki keadaan bersama.",
+                simbol: "Dua gelas matcha yang menunggu",
+                hubungan: "Memperlihatkan sisi sulit dari ketakutan pada PULANG #07, sebelum keputusan untuk kembali pada PULANG #09.",
+              },
             },
             {
               id: "pulang-09",
@@ -1192,6 +1240,12 @@
               title: "TETAP MEMILIH",
               body: "Dua hari kami tidak saling bicara. Aku bertanya pada diriku sendiri apakah kami masih berusaha saling mendekat, atau hanya takut menemukan semuanya sudah berubah. Di hari ketiga, aku mengirim foto langit sore tanpa keterangan apa pun, dan ia membalasnya dengan foto gelas matcha yang tinggal separuh. Setelah jeda dan sekian banyak pertimbangan, kami memilih untuk tidak berhenti di sana. Tidak semuanya kembali seperti semula, dan mungkin memang bukan itu yang kami cari.",
               highlight: "Memilih Kembali",
+              meaning: {
+                ringkas: "Memilih mendekat lagi setelah masa sulit.",
+                makna: "Ketika sebuah hubungan menghadapi jarak dan ketidakpastian, seseorang dapat mulai mempertanyakan apakah keduanya masih ingin mempertahankannya. Memilih untuk tetap bersama bukan berarti mengabaikan masalah atau memaksakan keadaan kembali seperti semula. Tulisan ini berbicara tentang keputusan untuk kembali saling mendekat setelah melalui masa sulit, dengan memahami bahwa hubungan tidak harus selalu berjalan sempurna untuk tetap layak diperjuangkan.",
+                simbol: "Foto langit sore dibalas foto matcha separuh",
+                hubungan: "Menjawab jarak pada PULANG #08 dengan keputusan untuk tidak berhenti, membuka ruang bagi masa depan pada PULANG #10.",
+              },
             },
             {
               id: "pulang-10",
@@ -1199,6 +1253,12 @@
               title: "SUATU HARI NANTI",
               body: "Percakapan kami kadang melangkah lebih jauh dari hari ini. Suatu malam kami membuka peta dan menandai beberapa tempat yang ingin dikunjungi, disusul rencana sederhana yang muncul begitu saja di sela obrolan. Aku diam-diam teringat photobooth di sudut mejaku, masih menunggu waktu yang pas untuk diberikan. Kami belum tahu mana yang akan benar-benar terwujud. Yang kusuka, masa depan mulai disebut dengan kata kami.",
               highlight: "Dalam Kata Kami",
+              meaning: {
+                ringkas: "Masa depan yang mulai disebut dengan kata kami.",
+                makna: "Ketika dua orang mulai membicarakan masa depan, hubungan yang dijalani perlahan memperoleh ruang dalam kemungkinan-kemungkinan yang belum terjadi. Rencana sederhana dan keinginan untuk mengunjungi tempat baru dapat menjadi gambaran tentang harapan yang mulai dibangun bersama. Tulisan ini menggambarkan bagaimana seseorang mulai memandang masa depan tidak hanya melalui keinginannya sendiri, tetapi juga melalui kemungkinan untuk berbagi perjalanan dengan orang lain, meskipun belum semua rencana memiliki kepastian.",
+                simbol: "Peta bertanda tempat, photobooth yang belum diberikan",
+                hubungan: "Melanjutkan keputusan PULANG #09: setelah memilih kembali, hubungan mulai membayangkan kemungkinan bersama.",
+              },
             },
             {
               id: "pulang-11",
@@ -1206,6 +1266,12 @@
               title: "PULANG",
               body: "Aku tidak lagi menjadikan seseorang sebagai jawaban atas semua bagian yang belum selesai dalam diriku. Masih ada jalan yang harus kutempuh sendiri, hal yang ingin kupelajari, dan sisi diriku yang belum sepenuhnya kupahami. Di antara semua itu, ada seseorang yang selalu ingin kukabari begitu sampai di kamar pada penghujung hari, kamar yang dulu hanya ruang dan kini punya satu alasan untuk dituju. Mungkin pulang bukan tentang berhenti berjalan, melainkan tentang punya alasan untuk kembali tanpa kehilangan arah sendiri.",
               highlight: "Tempat Kembali",
+              meaning: {
+                ringkas: "Pulang sebagai alasan untuk kembali tanpa kehilangan arah.",
+                makna: "Setelah melalui berbagai pengalaman bersama seseorang, muncul pemahaman bahwa hubungan tidak harus menjadi jawaban atas seluruh kekurangan dalam diri. Setiap orang tetap memiliki perjalanan pribadi, hal-hal yang perlu dipelajari, dan bagian diri yang belum sepenuhnya dipahami. Tulisan ini menggambarkan makna pulang sebagai sebuah tempat untuk kembali tanpa harus kehilangan arah dan identitas pribadi. Kehadiran seseorang dapat menjadi alasan untuk kembali, sementara perjalanan untuk mengenal diri sendiri tetap menjadi tanggung jawab masing-masing.",
+                simbol: "Kamar yang kini punya alasan untuk dituju",
+                hubungan: "Menjadi puncak PULANG #01–#10 sekaligus jawaban atas pertanyaan utama serial, “Apa semua ini akhirnya berarti?”.",
+              },
             },
           ],
           closing: {
@@ -1213,6 +1279,12 @@
             title: "SESUDAH PULANG",
             body: "Setelah halaman ini, pagi tetap datang dengan urusannya sendiri. Tugas menunggu, jalan masih panjang untuk dilewati. Di antaranya mungkin ada matcha di meja, suara dari ujung telepon, foto langit sore di galeri, atau hasil photobooth yang belum sempat kuberikan. Jika suatu hari aku membaca kembali sketsa ini, semoga aku masih mengenali awalnya: obrolan yang terlalu panjang, lambaian dari seberang jalan yang akhirnya kutemui, dan hal-hal kecil yang perlahan menetap. Semua itu, juga yang belum selesai, kini terasa seperti bagian dariku.\n\nAku tidak tahu apa yang menunggu setelah ini, dan tidak ingin menebak akhirnya. Halaman ini boleh selesai, tetapi aku masih ingin menggambar hari-hari biasa bersamanya.",
             highlight: "Hari-Hari Berikutnya",
+            meaning: {
+              ringkas: "Perjalanan tetap bermakna meski tanpa akhir yang pasti.",
+              makna: "Setelah seluruh perjalanan mencapai halaman terakhir, kehidupan tetap berlangsung dengan berbagai kesibukan dan pengalaman yang belum selesai. Hal-hal sederhana yang pernah menjadi bagian dari perjalanan kini tersimpan sebagai kenangan yang membentuk cara seseorang memandang dirinya sendiri. Penutup ini menggambarkan bahwa sebuah perjalanan tidak kehilangan makna hanya karena tidak memiliki akhir yang pasti. Semua pertemuan, kebiasaan, kesalahan, dan harapan yang pernah dijalani tetap menjadi bagian dari diri, bahkan setelah ceritanya selesai dituliskan.",
+              simbol: "Matcha di meja, foto langit sore, photobooth",
+              hubungan: "Menutup ARC 07 sekaligus seluruh SKETSA, merangkum perjalanan dari JIWA hingga PULANG.",
+            },
           },
         },
       ];
