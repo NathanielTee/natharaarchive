@@ -57,10 +57,10 @@
             folderBack: "#dfd0c9",
             folderFront: "linear-gradient(145deg, #ede0da 0%, #e1cfc7 100%)",
             gradient: "linear-gradient(135deg, #ede0da 0%, #e4d2ca 100%)",
-            paper: "#f7efeb",
-            closingPaper: "#ded7d3",
+            paper: "#f5f5f5",
+            closingPaper: "#ede0da",
             accent: "#660000",
-            highlightBg: "rgba(102, 0, 0, 0.11)",
+            highlightBg: "rgba(242, 81, 81, 0.2)",
             folderInk: "#660000",
             isLightFolder: true,
             openingInk: "#660000",
@@ -203,13 +203,13 @@
             folderBack: "#1e2372",
             folderFront: "linear-gradient(135deg, #292e91 0%, #377dc2 62%, #4ca9df 100%)",
             gradient: "linear-gradient(135deg, #292e91 0%, #3477bc 58%, #4ca9df 100%)",
-            paper: "#f1f6fb",
-            closingPaper: "#d9dde2",
+            paper: "#e8eeff",
+            closingPaper: "#dae3ff",
             accent: "#292e91",
-            highlightBg: "rgba(41, 46, 145, 0.14)",
-            folderInk: "#ffffff",
+            highlightBg: "rgba(0, 151, 178, 0.18)",
+            folderInk: "#e8eeff",
             isLightFolder: false,
-            openingInk: "#ffffff",
+            openingInk: "#e8eeff",
             isLightOpening: false,
           },
           opening: {
@@ -388,13 +388,13 @@
             folderBack: "#0c111c",
             folderFront: "linear-gradient(135deg, #111827 0%, #3b426d 100%)",
             gradient: "linear-gradient(135deg, #111827 0%, #3b426d 100%)",
-            paper: "#f1f2f7",
-            closingPaper: "#d9dade",
+            paper: "#f3f5fa",
+            closingPaper: "#d8def0",
             accent: "#3b426d",
-            highlightBg: "rgba(59, 66, 109, 0.15)",
-            folderInk: "#ffffff",
+            highlightBg: "rgba(168, 179, 255, 0.3)",
+            folderInk: "#dbe4ff",
             isLightFolder: false,
-            openingInk: "#ffffff",
+            openingInk: "#dbe4ff",
             isLightOpening: false,
           },
           opening: {
@@ -547,13 +547,13 @@
             folderBack: "#090c11",
             folderFront: "linear-gradient(135deg, #0d1117 0%, #2c3a4d 100%)",
             gradient: "linear-gradient(135deg, #0d1117 0%, #2c3a4d 100%)",
-            paper: "#eff2f6",
-            closingPaper: "#d7dade",
+            paper: "#efefea",
+            closingPaper: "#f0eae3",
             accent: "#2c3a4d",
-            highlightBg: "rgba(44, 58, 77, 0.15)",
-            folderInk: "#ffffff",
+            highlightBg: "rgba(138, 154, 134, 0.3)",
+            folderInk: "#94a3b8",
             isLightFolder: false,
-            openingInk: "#ffffff",
+            openingInk: "#94a3b8",
             isLightOpening: false,
           },
           opening: {
@@ -719,13 +719,13 @@
             folderBack: "#7b6755",
             folderFront: "linear-gradient(135deg, #927d69 0%, #eddfd3 100%)",
             gradient: "linear-gradient(135deg, #927d69 0%, #eddfd3 100%)",
-            paper: "#f7f1eb",
-            closingPaper: "#ded9d3",
+            paper: "#efefea",
+            closingPaper: "#f0eae3",
             accent: "#6e5a49",
-            highlightBg: "rgba(110, 90, 73, 0.16)",
-            folderInk: "#1f1710",
+            highlightBg: "rgba(138, 154, 134, 0.3)",
+            folderInk: "#3e2b1f",
             isLightFolder: true,
-            openingInk: "#1f1710",
+            openingInk: "#3e2b1f",
             isLightOpening: true,
           },
           opening: {
@@ -1913,6 +1913,9 @@
       // =======================================================================
       // 6. UI RENDERERS
       // =======================================================================
+      // Link ke catatan proses/log di Notion (halaman harus dibagikan ke publik)
+      const LOG_URL = "https://app.notion.com/p/SKETSA-435bbfe573a780298b97ea45e73da75b?source=copy_link";
+
       function renderNavbar() {
         const totalIssuesCount = SKETSA_FOLDERS.reduce((acc, f) => acc + f.issues.length, 0);
         const availableCount = SKETSA_FOLDERS.filter((f) => f.status !== "upcoming").length;
@@ -1952,6 +1955,17 @@
                 `
                   )
                   .join("")}
+
+                <a
+                  href="${LOG_URL}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="navbar-link-btn"
+                  style="display:inline-flex;align-items:center;text-decoration:none;font-size:13.3333px;"
+                  title="Buka log proses SKETSA di Notion"
+                >
+                  LOG ↗
+                </a>
 
                 <span class="navbar-meta">
                   ${availableLabel} AVAILABLE • ${totalIssuesCount} ISSUES
@@ -1997,6 +2011,17 @@
                 `
                   )
                   .join("")}
+
+                <a
+                  href="${LOG_URL}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="mobile-nav-item"
+                  style="text-decoration:none;"
+                >
+                  <span>LOG</span>
+                  <span style="font-size:10px;color:#8b8894;">NOTION ↗</span>
+                </a>
 
                 <div style="margin-top:0.35rem;padding-top:0.65rem;border-top:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:space-between;font-size:10px;letter-spacing:0.14em;color:#8b8894;">
                   <span>NATHARA ARCHIVE'S</span>
